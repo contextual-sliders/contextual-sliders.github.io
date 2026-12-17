@@ -17,7 +17,7 @@
   }
   main { text-align: center; padding: 48px 24px; }
   h1 {
-    margin: 0 auto 24px;
+    margin: 0 auto 28px;
     max-width: 22ch;
     font-size: clamp(30px, 5vw, 46px);
     line-height: 1.15;
@@ -25,13 +25,28 @@
     text-wrap: balance;
   }
   h1 span { display: block; font-weight: 400; color: #5b6470; font-size: 0.62em; margin-top: 10px; letter-spacing: 0; }
-  p { margin: 0; color: #5b6470; }
+  .authors { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; margin: 0 auto 10px; max-width: 760px; padding: 0; list-style: none; }
+  .authors li { white-space: nowrap; }
+  sup { color: #5b6470; font-size: 0.68em; }
+  .affil { margin: 0; color: #5b6470; font-size: 15.5px; }
+  .affil span { margin: 0 12px; white-space: nowrap; }
+  .soon { margin: 44px 0 0; font-size: 20px; font-weight: 600; letter-spacing: 0.01em; }
 </style>
 </head>
 <body>
 <main>
   <h1>Contextual Sliders<span>Continuous and Compositional Video Editing</span></h1>
-  <p>Daneul Kim, ...</p>
+  <ul class="authors">
+    <li>Daneul Kim<sup>1,2</sup></li>
+    <li>Duygu Ceylan<sup>2</sup></li>
+    <li>Yulia Gryaditskaya<sup>2</sup></li>
+    <li>Anna Frühstück<sup>2</sup></li>
+    <li>Chun-Hao Paul Huang<sup>2</sup></li>
+    <li>Jaesik Park<sup>1</sup></li>
+    <li>Tuanfeng Yang Wang<sup>2</sup></li>
+  </ul>
+  <p class="affil"><span><sup>1</sup>Seoul National University</span><span><sup>2</sup>Adobe Research</span></p>
+  <p class="soon">Coming soon</p>
 </main>
 </body>
 </html>
